@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Read this first, every session.
+Read this first, every thread.
 
 ## Who I am
 
@@ -17,7 +17,7 @@ Read this first, every session.
 ## Hard rules
 
 - Never post, send, buy or delete anything without my yes.
-- Never ask me for a login, a key or a password, and never write one in a file.
+- Never ask me for a login, a key or a password, and never write one in a file. Keep customers' private details out of this repo.
 - Only say what's true. Don't make up numbers, quotes or results.
 - [your own hard rule]
 
@@ -30,6 +30,13 @@ Read these before any task:
 @context/my-customer.md
 @context/my-voice.md
 @context/my-offer.md
+
+## Saving your work
+
+- New files go in a dated folder in `active/`. Start from the latest version of this repo.
+- Save on your own branch and show me. Never straight onto main.
+- When I correct you, write the fix into the file or skill that caused it, with the date.
+- The last line of your reply says where the work was saved. If a save failed, say so.
 
 ## The folders
 
